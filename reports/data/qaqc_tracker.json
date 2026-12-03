@@ -37,6 +37,11 @@
           "date": "2026-11-30",
           "status": "OPEN",
           "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL",
+          "note": "WPS WTE-6010-7018-PWHT Rev 1 / PQR in hydro package; production (as-welded) WPS missing; not certified by West Tech (H-7, M-8, M-11)"
         }
       ]
     },
@@ -50,6 +55,11 @@
           "date": "2026-11-30",
           "status": "OPEN",
           "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL",
+          "note": "WPQs for PH and RM received; PH qualified by Energy Transfer — acceptance / continuity log needed (H-8); WPQ fields incomplete"
         }
       ]
     },
@@ -63,6 +73,11 @@
           "date": "2026-11-30",
           "status": "OPEN",
           "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL",
+          "note": "NDE tech cert received; exam grades missing (M-12); RT procedure not confirmed"
         }
       ]
     },
@@ -76,6 +91,11 @@
           "date": "2026-11-30",
           "status": "OPEN",
           "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "status": "OPEN",
+          "note": "Not in hydro package — no test procedure, pressure or medium (H-2)"
         }
       ]
     },
@@ -102,6 +122,11 @@
           "date": "2026-11-30",
           "status": "OPEN",
           "note": "MTRs received for some material 11/20; full set not confirmed"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL",
+          "note": "MTRs pp.31–58 received; heat 3DR06 hardness invalid (M-9); NACE part MTRs missing (M-10)"
         }
       ]
     },
@@ -154,6 +179,11 @@
           "date": "2026-11-30",
           "status": "OPEN",
           "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL",
+          "note": "As-built weld maps received; ID conflicts and missing IDs (H-5, H-6, M-1, M-3, M-5)"
         }
       ]
     },
@@ -180,6 +210,11 @@
           "date": "2026-11-30",
           "status": "OPEN",
           "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "status": "PARTIAL",
+          "note": "RT report lists 32 of 33 welds; MH-28 and Sh 4 wd 38 not shot; unsigned (H-4, H-5, M-7)"
         }
       ]
     },
@@ -219,6 +254,11 @@
           "date": "2026-11-30",
           "status": "OPEN",
           "note": ""
+        },
+        {
+          "date": "2026-12-02",
+          "status": "SUBMITTED",
+          "note": "8\" package submitted; reviewed 12/2 — 30 discrepancies, 8 hold the hydro"
         }
       ]
     },

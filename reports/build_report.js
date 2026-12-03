@@ -160,7 +160,8 @@ function weldLogSection(asOf) {
     const pct = l.welds ? Math.round((done / l.welds) * 100) : 0;
     const chip = l.welds === 0 ? { chip: "ok", text: "THREADED" } : done === 0 ? { chip: "open", text: "NOT STARTED" }
       : done >= l.welds ? { chip: "ok", text: "COMPLETE" } : { chip: "open", text: "IN PROGRESS" };
-    rows.push([l.line, String(l.welds), String(done), l.welds ? pct + "%" : "—", inch ? fmt(inch) : "—", `${rt} / ${req}`, String(rej), l.hold ? { chip: "block", text: l.hold === true ? "HOLD" : String(l.hold) } : chip]);
+    const rejTxt = e.some((x) => typeof x.rtRejects === "number") ? String(rej) : (rt ? "Not recorded" : "0");
+    rows.push([l.line, String(l.welds), String(done), l.welds ? pct + "%" : "—", inch ? fmt(inch) : "—", `${rt} / ${req}`, rejTxt, l.hold ? { chip: "block", text: l.hold === true ? "HOLD" : String(l.hold) } : chip]);
   });
   const un = ent.filter((x) => !x.line);
   if (un.length) {
@@ -168,7 +169,8 @@ function weldLogSection(asOf) {
     tc += done; tin += inch;
     rows.push(["Line not reported", "—", String(done), "—", fmt(inch), "—", "—", { chip: "open", text: "ASSIGN LINE" }]);
   }
-  rows.push([{ chip: "ok", text: "PROJECT TOTAL" }, String(tw), String(tc), Math.round((tc / tw) * 100) + "%", fmt(tin), `${trt} / ${treq}`, String(trej), ""]);
+  const anyRej = ent.some((x) => typeof x.rtRejects === "number");
+  rows.push([{ chip: "ok", text: "PROJECT TOTAL" }, String(tw), String(tc), Math.round((tc / tw) * 100) + "%", fmt(tin), `${trt} / ${treq}`, anyRej ? String(trej) : (trt ? "Not recorded" : "0"), ""]);
   return { heading: "Weld Log — Cumulative by Line", table: { columns: [["Line", 26], ["Total Welds", 10], ["Complete", 10], ["%", 8], ["Weld In.", 10], ["RT Shots / Req'd", 13], ["Rejects", 9], ["Status", 14]], rows },
     note: `As of ${asOf}. Total welds per IFC isometrics Rev 0, 10/7/26 (${tw}); RT requirement ${wl.rtPercent}% of welds (MPLX).` + (wl.note ? " " + wl.note : "") };
 }
@@ -205,7 +207,7 @@ function qaTrackerSection(asOf) {
   const count = (s) => items.filter((i) => i.status === s).length;
   const rows = items.map((i) => [String(i.no), i.item + (i.note ? `\n${i.note}` : ""), i.due, { chip: QA_CHIP[i.status] || "open", text: i.status }]);
   return { heading: "QA/QC Deliverables Tracker", table: { columns: [["#", 5], ["Deliverable", 61], ["Due", 18], ["Status", 16]], rows },
-    note: `As of ${asOf}: ${count("RECEIVED")} received, ${count("PARTIAL")} partial, ${count("OPEN")} open, ${count("OVERDUE")} overdue of ${items.length}. Checklist issued to West Tech 11/30/26.` };
+    note: `As of ${asOf}: ${count("RECEIVED")} received, ${count("SUBMITTED")} submitted, ${count("PARTIAL")} partial, ${count("OPEN")} open, ${count("OVERDUE")} overdue of ${items.length}. Checklist issued to West Tech 11/30/26.` };
 }
 
 function applyRegisters(r) {

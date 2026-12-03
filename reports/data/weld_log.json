@@ -68,6 +68,15 @@
       "inches": 368,
       "welder": "Not recorded",
       "source": "Davy: 8\" line welded out by 11/25. 46 remaining welds x 8 DI = 368 in. (55 welds x 8 = 440 in. for the line)"
+    },
+    {
+      "date": "2026-12-02",
+      "line": "8\"-FL-12100-151S",
+      "welds": 0,
+      "inches": 0,
+      "rtShots": 32,
+      "welder": "PH, RM",
+      "source": "RT report in hydro package (reviewed 12/2): 32 welds listed; MH-28 and Sh 4 wd 38 not shot; rejects not stated"
     }
   ]
 }
