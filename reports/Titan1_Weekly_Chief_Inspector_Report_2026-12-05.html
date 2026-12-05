@@ -1,0 +1,363 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Titan 1 — Weekly Chief Inspector Report — 2026-12-05</title>
+<style>
+  :root {
+    --bg: #F7F5F1;
+    --surface: #FFFFFF;
+    --ink: #23211C;
+    --muted: #6E6A60;
+    --line: #DED9CE;
+    --line-soft: #EAE6DC;
+    --accent: #B4501E;
+    --accent-ink: #8F3F16;
+    --ok: #2E7D4F;
+    --ok-bg: #E4F0E8;
+    --warn: #9A6700;
+    --warn-bg: #F6EDD8;
+    --block: #B3372B;
+    --block-bg: #F6E3E0;
+    --chip-ink: #514D44;
+    --chip-bg: #EFEBE2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1B1A17;
+      --surface: #232119;
+      --ink: #ECE8DF;
+      --muted: #A39D8F;
+      --line: #3C3930;
+      --line-soft: #2E2B24;
+      --accent: #E07A3E;
+      --accent-ink: #E8905B;
+      --ok: #6FBE8F;
+      --ok-bg: #24352B;
+      --warn: #D9A94E;
+      --warn-bg: #37301F;
+      --block: #E08076;
+      --block-bg: #3B2724;
+      --chip-ink: #C9C3B4;
+      --chip-bg: #302D25;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #1B1A17;
+    --surface: #232119;
+    --ink: #ECE8DF;
+    --muted: #A39D8F;
+    --line: #3C3930;
+    --line-soft: #2E2B24;
+    --accent: #E07A3E;
+    --accent-ink: #E8905B;
+    --ok: #6FBE8F;
+    --ok-bg: #24352B;
+    --warn: #D9A94E;
+    --warn-bg: #37301F;
+    --block: #E08076;
+    --block-bg: #3B2724;
+    --chip-ink: #C9C3B4;
+    --chip-bg: #302D25;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+  }
+  .page { max-width: 60rem; margin: 0 auto; display: flex; flex-direction: column; gap: 2.25rem; }
+  code, .mono { font-family: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace; font-size: 0.92em; }
+
+  /* Masthead */
+  .masthead { border-top: 4px solid var(--accent); padding-top: 1.25rem; display: flex; flex-direction: column; gap: 1.1rem; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.72rem; font-weight: 700; color: var(--accent-ink); }
+  .masthead h1 { margin: 0; font-size: clamp(1.55rem, 3.5vw, 2.15rem); font-weight: 800; letter-spacing: -0.015em; text-wrap: balance; }
+  .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.75rem 2rem; border: 1px solid var(--line); background: var(--surface); padding: 1rem 1.25rem; }
+  .meta-grid dl { margin: 0; }
+  .meta-grid dt { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 700; }
+  .meta-grid dd { margin: 0.15rem 0 0; font-size: 0.95rem; }
+
+  /* Sections */
+  section { display: flex; flex-direction: column; gap: 0.75rem; }
+  .sec-head { display: flex; align-items: baseline; gap: 0.75rem; flex-wrap: wrap; border-bottom: 2px solid var(--line); padding-bottom: 0.5rem; }
+  .sec-head h2 { margin: 0; font-size: 1.12rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; }
+  h3 { font-size: 0.98rem; font-weight: 700; margin: 0.5rem 0 0; }
+  p { margin: 0; max-width: 65ch; }
+  ul { margin: 0; padding-left: 1.25rem; max-width: 65ch; }
+  li { margin: 0.3rem 0; }
+  .note { border-left: 3px solid var(--accent); background: var(--surface); padding: 0.75rem 1rem; font-size: 0.93rem; max-width: none; }
+  .note strong { color: var(--accent-ink); }
+
+  /* Status chips */
+  .chip { display: inline-block; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 0.18rem 0.55rem; border-radius: 2px; white-space: nowrap; color: var(--chip-ink); background: var(--chip-bg); }
+  .chip.ok { color: var(--ok); background: var(--ok-bg); }
+  .chip.warn { color: var(--warn); background: var(--warn-bg); }
+  .chip.block { color: var(--block); background: var(--block-bg); }
+
+  /* Tables */
+  .tablewrap { overflow-x: auto; border: 1px solid var(--line); background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th { text-align: left; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted); padding: 0.6rem 0.8rem; border-bottom: 2px solid var(--line); white-space: nowrap; }
+  td { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+  tbody tr:last-child td { border-bottom: none; }
+  td.num { color: var(--muted); font-variant-numeric: tabular-nums; }
+  td.nowrap { white-space: nowrap; }
+
+  footer { border-top: 1px solid var(--line); padding-top: 1rem; font-size: 0.8rem; color: var(--muted); max-width: none; }
+  footer p { max-width: none; }
+
+  @media print {
+    body { padding: 0; }
+    .tablewrap { overflow-x: visible; border-color: #999; }
+  }
+</style>
+<style>@media print{@page{size:letter;margin:0.5in}html{font-size:11px}.page{gap:1.4rem;max-width:none}}</style></head><body>
+<div class="page">
+
+  <header class="masthead">
+    <div>
+      <div class="eyebrow">Titan Plant 1 Closed Vent System Modifications &middot; Flare FL-12100 &middot; <span class="mono">CIR-W-2026-12-05</span></div>
+      <h1>Weekly Chief Inspector Report — Week Ending Saturday, December 5, 2026</h1>
+    </div>
+    <div class="meta-grid">
+      <dl><dt>Project</dt><dd>Titan Plant 1 Closed Vent System Modifications — Flare FL-12100</dd></dl>
+      <dl><dt>Site</dt><dd>MPLX Titan Plant 1 Gas Plant, Jal, NM</dd></dl>
+      <dl><dt>Client / Engineer</dt><dd>MPLX / Tegre</dd></dl>
+      <dl><dt>Contractor</dt><dd>West Tech Energy — Jose Salaises, Director of Operations</dd></dl>
+      <dl><dt>Period</dt><dd>Sun <span class="mono">11/29</span> – Sat <span class="mono">12/05</span> (work resumed Mon <span class="mono">11/30</span>)</dd></dl>
+      <dl><dt>Project No. / Week</dt><dd><span class="mono">NWM6010626</span> &middot; Week 3</dd></dl>
+      <dl><dt>Prepared By</dt><dd>Davy Francis, Chief Inspector</dd></dl>
+      <dl><dt>Distribution</dt><dd>Joel Schweers (MPLX + Tegre), Eric Miller, Ruben Montalvo</dd></dl>
+      <dl><dt>Next Milestone</dt><dd>Piping and structural foundations / pipe supports complete <span class="mono">12/18</span></dd></dl>
+    </div>
+  </header>
+
+  <section>
+    <div class="sec-head"><h2>01 &middot; Executive Summary</h2></div>
+    <p>First full week back after Thanksgiving. The fuel gas reroute is no longer holding us up. Tegre issued the revised 3D model on <span class="mono">11/30</span> and an updated model on <span class="mono">12/1</span>. Engineering, construction and Operations all approved the routing and valve placement (<span class="mono">12/3</span>–<span class="mono">12/4</span>), and the revised IFC ISOs and BOM were released to Procore as a submittal the afternoon of <span class="mono">12/3</span>. Joel's updated schedule (<span class="mono">12/4</span>): the 2" fuel gas line must be fabricated, tested and ready to set by <span class="mono">12/18</span>. Installing it in the rack slips to early January because the area is H₂S-restricted and the work needs personnel under air and a critical lift. West Tech (Carlos Ricardo) issued a revised schedule on <span class="mono">12/5</span>.</p>
+    <p>On the civil side, Tegre issued <span class="mono">TTN1-FDN-0012</span> Foundation Details <span class="mono">Rev 1</span> on <span class="mono">12/3</span> after the <span class="mono">12/2</span> flare and guy wire foundation meeting. Encore's anchor bolt template (<span class="mono">260095-T01-001</span>) came in <span class="mono">12/5</span>, and we need to verify it before the flare foundation pour. For the hydro package, Ken issued the Hydro Discrepancy Report and rev 1 package on <span class="mono">12/3</span>. Tegre confirmed that sheet 5 of <span class="mono">8"-FL-12100-151S</span> exists and re-sent the full 6-sheet set. The I&amp;E contractor, C-G Electrical, mobilizes Mon <span class="mono">12/7</span> and submitted an RFI on panel status, rack space and conduit routing. Answers are due COB <span class="mono">12/7</span>.</p>
+    <p>What I need from MPLX / engineering: written 100% RT direction (still open), RT results / reader sheets from <span class="mono">11/30</span>, pricing and authorization for the reroute (PCO-01), and answers to the C-G Electrical RFI.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>02 &middot; Key Metrics</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Metric</th><th>This Week</th><th>To Date</th><th>Trend</th></tr></thead>
+        <tbody>
+          <tr><td>Headcount</td><td>Not in my sources (WT daily reports <span class="mono">11/30</span>–<span class="mono">12/4</span> attached, not summarized)</td><td>Roster R1: 12</td><td><span class="chip">Partial data</span></td></tr>
+          <tr><td>Welds completed (of 137)</td><td>Not reported</td><td>55 (40%)</td><td><span class="chip warn">Fuel gas counts changing</span></td></tr>
+          <tr><td>Weld inches</td><td>Not reported</td><td>440</td><td><span class="chip">8" complete</span></td></tr>
+          <tr><td>RT shots / rejects</td><td>RT of 55 welds scheduled <span class="mono">11/30</span>; results not received</td><td>Not confirmed</td><td><span class="chip warn">Reader sheets needed</span></td></tr>
+          <tr><td>Safety: incidents / H₂S alarms</td><td>None reported</td><td>None reported</td><td><span class="chip ok">None reported</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>03 &middot; Progress by Area</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Area</th><th>Accomplished This Week</th><th>% Complete</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="nowrap">Civil / Foundations</td><td>Flare and guy wire foundation meeting held <span class="mono">12/2</span>. <span class="mono">TTN1-FDN-0012</span> <span class="mono">Rev 1</span> issued <span class="mono">12/3</span>. Ken's civil review (<span class="mono">12/1</span>) and Flare Foundation Design Review Summary (<span class="mono">12/3</span>) done. Encore anchor template received <span class="mono">12/5</span>. The pours targeted for <span class="mono">12/5</span> are not confirmed in my sources.</td><td>Not recorded</td><td><span class="chip warn">In progress</span></td></tr>
+          <tr><td class="nowrap">Structural Steel</td><td>Platforms deferred to January (reconfirmed <span class="mono">12/4</span>).</td><td>0</td><td><span class="chip">January</span></td></tr>
+          <tr><td class="nowrap">Piping</td><td><span class="mono">8"-FL-12100-151S</span> welded out. Revised 2" fuel gas IFC ISOs and BOM released <span class="mono">12/3</span>. Fabrication and testing are due <span class="mono">12/18</span>, with the rack install in January.</td><td>40% of welds</td><td><span class="chip warn">Hold released</span></td></tr>
+          <tr><td class="nowrap">Flare Erection</td><td>Encore technician originally set for <span class="mono">12/9</span>. West Tech will give notice when ready. Base plate drilling to 15/16" is pending Encore acceptance.</td><td>0</td><td><span class="chip">Not started</span></td></tr>
+          <tr><td class="nowrap">Electrical &amp; Controls</td><td>C-G Electrical mobilizes equipment and material Mon <span class="mono">12/7</span>. They submitted an RFI <span class="mono">12/5</span>. Underground conduit is to be rigid and wrapped; no PVC.</td><td>0</td><td><span class="chip warn">Mobilizing</span></td></tr>
+          <tr><td class="nowrap">Testing &amp; Turnover</td><td>Docs for Hydro compiled <span class="mono">12/2</span>. Discrepancy report and rev 1 package issued <span class="mono">12/3</span>. Hydro waits on the high-priority discrepancies being resolved.</td><td>0</td><td><span class="chip warn">Package review</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>04 &middot; Safety &amp; H₂S Summary</h2></div>
+    <ul>
+      <li>No incidents, near misses or H₂S alarms were reported this week.</li>
+      <li><strong>New exposure:</strong> the 2" fuel gas rack install (January) is in an H₂S-restricted area and needs personnel under air plus a critical lift. A lift plan, air work plan, fit testing and an air trailer inspection are needed before that work (actions 9, 32).</li>
+      <li>Excavation, hot work and H₂S controls remain in effect per MPLX SOW <span class="mono">Rev 3</span> (<span class="mono">SAF-STD-0005</span>, <span class="mono">-0007</span>, <span class="mono">-0017</span>). C-G Electrical joins the site <span class="mono">12/7</span>; confirm orientation before they start work.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>05 &middot; Quality, NDE &amp; Hydrotest</h2></div>
+    <ul>
+      <li>RT of all 55 welds on <span class="mono">8"-FL-12100-151S</span> was scheduled for Mon <span class="mono">11/30</span>. Results and reader sheets have not reached me (action 27).</li>
+      <li>Written direction on the RT percentage is still open: the ISOs show X-ray qty 20% and MPLX has directed 100% (action 26).</li>
+      <li>Hydro package: Ken issued the Hydro Discrepancy Report <span class="mono">12/3</span>, high-priority items first and clerical items after, then an updated report and Docs for Hydro <span class="mono">rev 1</span>. Tegre confirmed that every issued <span class="mono">8"-FL-12100-151S</span> ISO set includes sheet 5 and sent the full 6-page set, which closes the missing-sheet item (action 30).</li>
+      <li>Concrete: West Tech tests and sends results to MPLX. MPLX holds a hold point before each pour to check dimensions, elevations and the anchor bolt pattern against <span class="mono">FDN-0012 Rev 1</span> and the Encore template (actions 22, 33).</li>
+      <li>QC submittals (WPS/PQR, welder quals, NDE procedures, test limits) are still outstanding (action 21).</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>06 &middot; Weld Log — Cumulative by Line</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Line</th><th>Total Welds</th><th>Complete</th><th>%</th><th>Weld In.</th><th>RT Shots / Req'd</th><th>Rejects</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">8"-FL-12100-151S</td><td class="num">55</td><td class="num">55</td><td class="num">100%</td><td class="num">440</td><td class="num">Not confirmed / 55</td><td class="num">—</td><td><span class="chip ok">Complete</span></td></tr>
+          <tr><td class="mono">2"-FG-12120-151</td><td class="num">23*</td><td class="num">0</td><td class="num">0%</td><td class="num">—</td><td class="num">0 / 23*</td><td class="num">0</td><td><span class="chip warn">Revised IFC</span></td></tr>
+          <tr><td class="mono">2"-FG-12013-151S</td><td class="num">30*</td><td class="num">0</td><td class="num">0%</td><td class="num">—</td><td class="num">0 / 30*</td><td class="num">0</td><td><span class="chip warn">Revised IFC</span></td></tr>
+          <tr><td class="mono">1"-FG-12010-151</td><td class="num">3*</td><td class="num">0</td><td class="num">0%</td><td class="num">—</td><td class="num">0 / 3*</td><td class="num">0</td><td><span class="chip warn">Revised IFC</span></td></tr>
+          <tr><td class="mono">1"-FG-12010-151S</td><td class="num">21*</td><td class="num">0</td><td class="num">0%</td><td class="num">—</td><td class="num">0 / 21*</td><td class="num">0</td><td><span class="chip warn">Revised IFC</span></td></tr>
+          <tr><td class="mono">1"-FG-12012-151</td><td class="num">0*</td><td class="num">0</td><td class="num">—</td><td class="num">—</td><td class="num">0 / 0</td><td class="num">0</td><td><span class="chip warn">Revised IFC</span></td></tr>
+          <tr><td class="mono">EXIST 2"-FG-13003-151 (tie-in)</td><td class="num">5*</td><td class="num">0</td><td class="num">0%</td><td class="num">—</td><td class="num">0 / 5*</td><td class="num">0</td><td><span class="chip warn">Revised IFC</span></td></tr>
+          <tr><td><strong>PROJECT TOTAL</strong></td><td class="num"><strong>137*</strong></td><td class="num"><strong>55</strong></td><td class="num"><strong>40%</strong></td><td class="num"><strong>440</strong></td><td class="num">Not confirmed / 137</td><td class="num">—</td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.8rem;color:var(--muted);max-width:none">As of <span class="mono">2026-12-05</span>. *Fuel gas counts are from IFC <span class="mono">Rev 0</span> (<span class="mono">10/7/26</span>). These lines were superseded by the revised IFC ISOs and BOM released <span class="mono">12/3/26</span>, so counts are to be re-taken from the revised set. Weld inches = welds × nominal pipe size (West Tech method). RT at 100% per MPLX direction; written direction pending.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>07 &middot; RFIs &amp; Discrepancies</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Ref.</th><th>Subject</th><th>Responsible</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="nowrap">RFI 12</td><td>Flare anchors: <span class="mono">TTN1-FDN-0012</span> <span class="mono">Rev 1</span> issued <span class="mono">12/3</span>. Encore anchor template <span class="mono">260095-T01-001</span> sent <span class="mono">12/5</span> in response to West Tech's request for leg-by-leg layout, spacing and orientation (<span class="mono">Detail 15</span>, <span class="mono">Note 3</span>). Still to confirm: who supplies the physical template and when, plus Encore acceptance of base plate drilling. Note: the flare foundation is <span class="mono">FDN-0012 Detail 15</span>, not <span class="mono">FDN-0011 Detail 14</span> as cited <span class="mono">11/23</span>.</td><td>Joel / Tegre / Encore</td><td><span class="chip warn">Verify before pour</span></td></tr>
+          <tr><td class="nowrap">C-G RFI</td><td>Sent <span class="mono">12/5</span> by Hector Armendariz. Asks for the location and delivery status of <span class="mono">CP-12110</span> (camera panel), <span class="mono">VFD-12100</span> (blower VFD) and <span class="mono">BMS-12100</span> (BMS panel). Rack <span class="mono">SWRK-3110</span> is full, so mounting locations are needed (modify or extend it, or provide a new rack). Also asks approval to reroute 120 VAC circuits <span class="mono">P-UPS-CAM12110</span> and <span class="mono">P-UPS-BMS12100</span> through the existing overhead tray instead of underground.</td><td>Pat Schmidt (by COB <span class="mono">12/7</span>)</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="nowrap">Conduit</td><td>PVC is not acceptable for underground. Use rigid conduit, wrapped (Jose / Pat, <span class="mono">12/5</span>). C-G acknowledged.</td><td>C-G Electrical</td><td><span class="chip ok">Answered</span></td></tr>
+          <tr><td class="nowrap">Hydro pkg</td><td>Hydro Discrepancy Report <span class="mono">12/3</span> (updated same day; package <span class="mono">rev 1</span>). Tegre closed the missing sheet 5 item.</td><td>West Tech / Tegre</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="nowrap">Fuel gas</td><td>Reroute approved (Engineering <span class="mono">12/3</span>, Construction <span class="mono">12/3</span>, Ops <span class="mono">12/4</span>). Revised IFC ISOs, BOM, model and piping plans released <span class="mono">12/3</span>.</td><td>Tegre / Joel</td><td><span class="chip ok">Closed</span></td></tr>
+          <tr><td class="nowrap">RT %</td><td>ISO title blocks show X-ray qty 20%; MPLX directed 100%.</td><td>Joel / MPLX</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="nowrap">Tie-ins</td><td>SOW <span class="mono">Rev 3</span> §3.1 lists five tie-in systems; §3.1.3 says four. Re-confirm against the revised fuel gas routing.</td><td>Joel</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="nowrap">Project no.</td><td><span class="mono">NWM6010626</span> vs <span class="mono">NWM6011125</span> (SOW <span class="mono">Rev 3</span> Appendix A).</td><td>Joel / Tegre</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="nowrap">Layout</td><td>Survey benchmark / datum: Tegre answer under review.</td><td>Tegre / West Tech</td><td><span class="chip warn">Open</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>08 &middot; Change Orders</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>CO No.</th><th>Date</th><th>Record</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="nowrap">PCO-01</td><td class="mono">10/22 – 11/25</td><td>Carried from <span class="mono">CIR-W-2026-11-28</span>. The pilot gas shut-in at Combustor <span class="mono">FL-12020</span> is not available, so the fuel gas is rerouted through the rack. The Rev 0 fuel gas spools were red-lined "do not fabricate" (JRS, <span class="mono">11/23/26</span>).</td><td><span class="chip warn">Potential</span></td></tr>
+          <tr><td></td><td class="mono">11/30</td><td>Teams meeting on rerouting the 2" fuel gas line to the new flare.</td><td></td></tr>
+          <tr><td></td><td class="mono">12/1</td><td>Tegre posted <span class="mono">TP1 VRU &amp; FLARE MASTER MODEL (IFC REV 1 11-30-26)</span> for review, then an updated model <span class="mono">12-1-26</span> (routing and valve placement).</td><td></td></tr>
+          <tr><td></td><td class="mono">12/3</td><td>Approved by Don Lauritsen and Luke (Engineering) and by Eric Miller with Davy (Construction). Tegre uploaded the revised 3D model, ISOs, BOM and piping plans to Procore as a submittal. IFCs and BOM were released.</td><td></td></tr>
+          <tr><td></td><td class="mono">12/4</td><td>Operations approved. Joel set the schedule: 2" fuel gas fabricated, tested and ready to set by <span class="mono">12/18</span>; rack install in early January (H₂S-restricted, under air, critical lift).</td><td></td></tr>
+          <tr><td>Open</td><td></td><td>West Tech to price the revised fuel gas work, including the January install under air with a critical lift. MPLX written authorization is required before that work proceeds.</td><td><span class="chip warn">Needed</span></td></tr>
+          <tr><td>Open</td><td></td><td>West Tech to list any Rev 0 fuel gas spools fabricated or partly fabricated before the hold.</td><td><span class="chip warn">Needed</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.8rem;color:var(--muted);max-width:none">This running record starts from the first notice of the scope change. Per MPLX SOW <span class="mono">Rev 3</span>, extra work needs written authorization under the contract before it proceeds. Company inspection personnel have no contractual change authority.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>09 &middot; Standby Time</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Date</th><th>Start</th><th>Finish</th><th>Hours</th><th>Crew Size</th><th>Cause</th><th>Verified By</th></tr></thead>
+        <tbody>
+          <tr><td>—</td><td>—</td><td>—</td><td class="num">0</td><td>—</td><td>No standby time reported this week.</td><td>—</td></tr>
+          <tr><td><strong>Week Total</strong></td><td></td><td></td><td class="num"><strong>0</strong></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>10 &middot; Correspondence Log</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Date</th><th>Sent / Received</th><th>From → To</th><th>Subject / Outcome</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">11/25</td><td>Received (cc)</td><td>Dustin Stroman (Tegre) → Jose, Joel</td><td>Flare anchors: (2) 7/8" F1554 Gr 36 per leg, 15/16" holes, 15" embed, 4" projection, 1 shear hairpin per leg.</td></tr>
+          <tr><td class="mono">11/26</td><td>Received</td><td>Jose Salaises → Joel, Ruben, Davy</td><td>WT daily reports <span class="mono">11/24</span>–<span class="mono">11/25</span>. Man-hour sheet still missing.</td></tr>
+          <tr><td class="mono">11/30</td><td>Received</td><td>Joel → Davy</td><td>Add Eric Miller to the chief report distribution.</td></tr>
+          <tr><td class="mono">11/30</td><td>Received</td><td>Jose → Joel, Davy, Ken, Lupe, Ruben</td><td>West Tech Weekly Look Ahead (xlsx).</td></tr>
+          <tr><td class="mono">11/30–12/4</td><td>Received</td><td>Jose Salaises / Ken Benoit → team</td><td>West Tech daily reports <span class="mono">11/30</span>, <span class="mono">12/1</span>, <span class="mono">12/2</span>, <span class="mono">12/3</span>, <span class="mono">12/4</span>. Ken's inspector dailies <span class="mono">11/30</span>–<span class="mono">12/4</span>. Photos <span class="mono">11/30</span>, <span class="mono">12/2</span>.</td></tr>
+          <tr><td class="mono">12/1</td><td>Received / Sent</td><td>Joel ↔ Davy</td><td>Encore technician (assembly only, originally <span class="mono">12/9</span>). I replied that we will give plenty of notice.</td></tr>
+          <tr><td class="mono">12/1</td><td>Received</td><td>Joel (Procore) → Davy, Lucas, Don</td><td>Revised fuel gas models for review (<span class="mono">IFC Rev 1 11-30-26</span>, then <span class="mono">12-1-26</span>).</td></tr>
+          <tr><td class="mono">12/1</td><td>Received</td><td>Jose → Davy</td><td>Main flare foundation is <span class="mono">TTN1-FDN-0012-VRU Detail 15</span>; bolt pattern per <span class="mono">260095-ENV061860-GA001D</span> Base Pad Detail.</td></tr>
+          <tr><td class="mono">12/1–12/3</td><td>Received</td><td>Ken Benoit → Davy</td><td>Civil review; Flare Foundation Design Review Summary; Docs for Hydro; Hydro Discrepancy Report and update; Docs for Hydro <span class="mono">rev 1</span>.</td></tr>
+          <tr><td class="mono">12/2</td><td>Meeting</td><td>Joel → team</td><td>Titan Plant 1 New Flare Foundations and Guy Wire Foundations (time rescheduled twice).</td></tr>
+          <tr><td class="mono">12/3</td><td>Received</td><td>Dustin Stroman → team</td><td><span class="mono">TTN1-FDN-0012</span> Foundation Details <span class="mono">Rev 1</span>.</td></tr>
+          <tr><td class="mono">12/3</td><td>Received</td><td>Don Lauritsen, Eric Miller → Joel, Dustin</td><td>Fuel gas reroute approved; Tegre to proceed with ISOs and BOM.</td></tr>
+          <tr><td class="mono">12/3</td><td>Received</td><td>Dustin Stroman → Eric, Joel, construction</td><td>Revised fuel gas files on Procore. Full 6-sheet <span class="mono">8"-FL-12100-151S</span> set, so sheet 5 is not missing.</td></tr>
+          <tr><td class="mono">12/4</td><td>Received / Sent</td><td>Lucas Hoperich; Davy → team</td><td>Ops approval. I confirmed the IFCs and BOM were released <span class="mono">12/3</span>.</td></tr>
+          <tr><td class="mono">12/4</td><td>Received (cc)</td><td>Joel → Jose</td><td>Updated flare construction schedule (2" fuel gas ready by <span class="mono">12/18</span>; rack install January).</td></tr>
+          <tr><td class="mono">12/5</td><td>Received</td><td>Jose → Joel, Ruben; Joel → Jose</td><td>Request for the anchor bolt layout / template. Joel sent the Encore <span class="mono">260095-T01-001</span> package.</td></tr>
+          <tr><td class="mono">12/5</td><td>Received</td><td>Hector Armendariz (C-G) ↔ Pat Schmidt, Jose</td><td>RFI: panels, rack space, 120 VAC routing. Pat will answer by COB <span class="mono">12/7</span>; this does not delay the <span class="mono">12/7</span> mobilization. Underground conduit is rigid and wrapped; no PVC.</td></tr>
+          <tr><td class="mono">12/5</td><td>Received</td><td>Carlos Ricardo (West Tech) → team</td><td>Revised Flare Construction Schedule (<span class="mono">DD 12-05-26</span>).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>11 &middot; Action Item Register</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>#</th><th>Action</th><th>Owner</th><th>Due</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td>Submit outstanding scatter sheet and weekly update. Weekly Look Ahead received <span class="mono">11/30</span>.</td><td>West Tech</td><td class="mono">11/20</td><td><span class="chip ok">Done</span></td></tr>
+          <tr><td class="num">5</td><td>Coordinate any Saturday work with Davy.</td><td>Contractor</td><td>Before work</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">6</td><td>Identify the project lead and QA/QC contact. Clarify responsibility for weld mapping, bolt-ups and hydrotest packages. Roster R1 names Sergio Corral, Efren Garay and Cesar Garcia (QA/QC).</td><td>West Tech</td><td>TBD</td><td><span class="chip warn">Partial</span></td></tr>
+          <tr><td class="num">7</td><td>Provide daily headcount, task assignments, work plan, prior-day accomplishments and end-of-day weld production. Reports received <span class="mono">11/30</span>–<span class="mono">12/4</span>. Line/ISO, shots and reader sheets are still needed.</td><td>Contractor</td><td>Daily</td><td><span class="chip warn">Partial</span></td></tr>
+          <tr><td class="num">9</td><td>Confirm safety coverage, fit testing for work under air, and air trailer inspection. Now required for the January 2" fuel gas rack install.</td><td>Contractor</td><td>Before air work</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">10</td><td>Provide BOM information and cross-reference delivered materials. Revised fuel gas BOM issued <span class="mono">12/3</span>; reconcile it against delivered material.</td><td>Project team / Contractor</td><td>TBD</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">12</td><td>Coordinate documentation requests for FCO closeout, PSSR and commissioning through Rebecca.</td><td>Contractor</td><td>Ongoing</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">14</td><td>Confirm survey benchmark, vertical datum and governing civil revision. Tegre response from <span class="mono">11/21</span> is under review.</td><td>Joel Schweers / Tegre</td><td>Before staking</td><td><span class="chip warn">Partial</span></td></tr>
+          <tr><td class="num">15</td><td>Flare anchor bolts (RFI 12). <span class="mono">TTN1-FDN-0012 Rev 1</span> issued <span class="mono">12/3</span>; Encore template <span class="mono">260095-T01-001</span> sent <span class="mono">12/5</span>. Still to confirm: the 1'-9" length vs 15" embed + 4" projection (19"), and who furnishes the anchors and hairpins.</td><td>Joel Schweers / Tegre</td><td>Before placement</td><td><span class="chip warn">Partial</span></td></tr>
+          <tr><td class="num">16</td><td>Give Joel the date for the Encore technician to be on site for flare assembly (originally <span class="mono">12/9</span>; Encore wants as much notice as possible).</td><td>West Tech / Davy</td><td>TBD</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">17</td><td>Send West Tech the MPLX NG&amp;NGL weekly man-hour safety report form (Jose asked again <span class="mono">11/26</span>).</td><td>Joel / Ruben</td><td>TBD</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">18</td><td>Fuel gas reroute: issue new ISOs, revised BOM and updated P&amp;IDs. Approved <span class="mono">12/3</span>–<span class="mono">12/4</span>; IFCs, BOM, model and piping plans released <span class="mono">12/3</span>.</td><td>Joel Schweers / Tegre</td><td class="mono">12/3</td><td><span class="chip ok">Done</span></td></tr>
+          <tr><td class="num">19</td><td>Hold on Rev 0 red-lined fuel gas spools. Lifted by the revised IFC of <span class="mono">12/3</span>. Fabricate only from the revised ISOs; Rev 0 hold sheets are void.</td><td>West Tech</td><td class="mono">12/3</td><td><span class="chip ok">Done</span></td></tr>
+          <tr><td class="num">19A</td><td>Reconcile the project number: SOW <span class="mono">Rev 3</span> Appendix A shows <span class="mono">NWM6010626</span> vs <span class="mono">NWM6011125</span>. (Listed as a second #19 last week; relabeled 19A.)</td><td>Joel Schweers / Tegre</td><td>TBD</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">20</td><td>Confirm the authorized tie-ins against the revised routing (SOW §3.1 lists five; §3.1.3 says four).</td><td>Joel Schweers</td><td>TBD</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">21</td><td>Submit QC documents for MPLX review: WPS/PQR, welder qualifications, NDE procedures, pressure-test limits, hold points and coating inspection plan (SOW <span class="mono">Rev 3</span> §3.1.6).</td><td>West Tech</td><td>Before testing</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">22</td><td>Provide concrete testing and send results to MPLX. Confirm dimensions, elevations, anchor bolt patterns and vendor loads at the MPLX hold point before each pour.</td><td>West Tech</td><td>Before each pour</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">23</td><td>Field-drill the existing flare base plate holes from 3/4" to 15/16" for the 7/8" anchors (detail now issued; needs #24 first).</td><td>West Tech</td><td>After #24</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">24</td><td>Confirm Encore accepts field drilling of the flare base plates.</td><td>Joel Schweers / Encore</td><td>Before drilling</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">25</td><td>Hold markup DWG. 2. Likely superseded by the revised IFC of <span class="mono">12/3</span>; confirm with Joel and close.</td><td>Joel Schweers</td><td>TBD</td><td><span class="chip warn">Confirm</span></td></tr>
+          <tr><td class="num">26</td><td>Confirm the RT requirement in writing: ISOs show X-ray qty 20%; MPLX has directed 100%.</td><td>Joel Schweers / MPLX</td><td>ASAP</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">27</td><td>RT of 55 welds on <span class="mono">8"-FL-12100-151S</span> (scheduled <span class="mono">11/30</span>). Send results, reader sheets and any repairs to MPLX.</td><td>West Tech / NDE</td><td>ASAP</td><td><span class="chip warn">Results needed</span></td></tr>
+          <tr><td class="num">28</td><td>Follow up with the I&amp;E contractor on start date and materials. C-G Electrical mobilizes <span class="mono">12/7</span>; open material questions moved to #34.</td><td>Davy</td><td class="mono">11/30</td><td><span class="chip ok">Done</span></td></tr>
+          <tr><td class="num">29</td><td>Touch base with engineering on the revised fuel gas IFC ISOs. Released <span class="mono">12/3</span>.</td><td>Davy / Tegre</td><td class="mono">11/30</td><td><span class="chip ok">Done</span></td></tr>
+          <tr><td class="num">30</td><td>Resolve the Hydro Discrepancy Report items (<span class="mono">12/3</span>, package <span class="mono">rev 1</span>), high-priority first and then clerical, before hydro. The missing sheet 5 item is closed by Tegre.</td><td>West Tech / Tegre / Ken</td><td>Before hydro</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">31</td><td>Fabricate and test the 2" fuel gas line to the revised IFC (<span class="mono">12/3</span>) so it is ready to set in the rack by <span class="mono">12/18</span>.</td><td>West Tech</td><td class="mono">12/18</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">32</td><td>Plan the January rack install of the 2" fuel gas: H₂S-restricted area, personnel under air, critical lift plan.</td><td>West Tech / MPLX</td><td>Before January</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">33</td><td>Verify the main flare anchor layout for all three legs against Encore template <span class="mono">260095-T01-001</span> and <span class="mono">FDN-0012 Rev 1</span> <span class="mono">Detail 15</span> / <span class="mono">Note 3</span>. Confirm who supplies the physical template and when it will be on site.</td><td>West Tech / Joel</td><td>Before pour</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">34</td><td>Answer the C-G Electrical RFI: delivery status and location of <span class="mono">CP-12110</span>, <span class="mono">VFD-12100</span> and <span class="mono">BMS-12100</span>; mounting with <span class="mono">SWRK-3110</span> full; overhead tray reroute of <span class="mono">P-UPS-CAM12110</span> / <span class="mono">P-UPS-BMS12100</span>.</td><td>Pat Schmidt</td><td>COB <span class="mono">12/7</span></td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">35</td><td>Verify the underground conduit is rigid and wrapped (no PVC) before the duct bank concrete pour.</td><td>C-G Electrical / Davy</td><td>Before duct bank pour</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">36</td><td>Review West Tech's revised flare construction schedule (<span class="mono">DD 12-05-26</span>) against the <span class="mono">12/18</span> milestones and the <span class="mono">12/20</span>–<span class="mono">1/3</span> shutdown.</td><td>Joel / Davy</td><td class="mono">12/7</td><td><span class="chip warn">Open</span></td></tr>
+          <tr><td class="num">37</td><td>Add Eric Miller to the chief report distribution.</td><td>Davy</td><td>This report</td><td><span class="chip ok">Done</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:0.8rem;color:var(--muted);max-width:none">Status as of <span class="mono">12/5</span>. Items 3 and 11 (Done last week) are removed. Items marked Done this week appear once more and then drop off. Numbers are never reused.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>12 &middot; Two-Week Look Ahead</h2></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Week</th><th>Planned Work</th><th>Manpower</th><th>Constraints</th></tr></thead>
+        <tbody>
+          <tr><td class="nowrap mono">12/07 – 12/12</td><td>C-G Electrical mobilizes Mon <span class="mono">12/7</span> and starts I&amp;E. Verify the flare anchor template, then complete the flare, guy wire and pipe support foundations (MPLX hold point before each pour). Start 2" fuel gas fabrication from the revised IFC. Resolve hydro discrepancies and schedule the hydro. Set the Encore technician date (originally <span class="mono">12/9</span>).</td><td>Not recorded</td><td>C-G RFI answers (COB <span class="mono">12/7</span>); anchor template verification; RT results and 100% RT direction; hydro package 24 hr before the test</td></tr>
+          <tr><td class="nowrap mono">12/13 – 12/19</td><td>Complete piping and structural foundations / pipe supports by <span class="mono">12/18</span>. 2" fuel gas fabricated, tested and ready to set by <span class="mono">12/18</span>. Flare assembly with the Encore technician if ready.</td><td>Not recorded</td><td>Holiday shutdown <span class="mono">12/20</span> – <span class="mono">1/3</span>. Rack install, platforms, I&amp;E completion and commissioning are in January.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="meta-grid" style="grid-template-columns:1fr 1fr">
+    <dl><dt>Prepared By — Signature / Date</dt><dd style="padding-top:1.5rem">Davy Francis, Chief Inspector</dd></dl>
+    <dl><dt>Received By — Signature / Date</dt><dd style="padding-top:1.5rem">MPLX Project Representative</dd></dl>
+  </div>
+
+  <footer>
+    <p>Davy Francis &nbsp;|&nbsp; Chief Inspector &nbsp;|&nbsp; MPLX Titan Plant 1 Gas Plant. Compiled from project email traffic <span class="mono">11/25</span>–<span class="mono">12/5/26</span>, carried forward from <span class="mono">CIR-W-2026-11-28</span>. West Tech and inspector daily reports were email attachments and are not itemized here. Field quantities (headcount, welds, pours, RT results) are "not reported" until confirmed from those reports.</p>
+  </footer>
+
+</div>
+</body></html>
