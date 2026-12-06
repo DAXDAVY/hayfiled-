@@ -304,10 +304,28 @@
         ],
         "rows": [
           [
+            "09:17 – 09:45",
+            "Received",
+            "Joel → Ruben, Jose, Lupe, Ken, Davy",
+            "Meeting: new flare foundations and guy wire foundations (time changed twice)."
+          ],
+          [
+            "12:31 / 15:54",
+            "Received",
+            "Ken Benoit; Joel → Davy",
+            "West Tech hydro package for 8\"-FL-12100-151S (Docs For Hydro)."
+          ],
+          [
             "12/2",
             "Issued",
             "Davy → West Tech (via project folder)",
-            "Hydro Package Discrepancy Report for 8\"-FL-12100-151S: 8 High, 12 Medium, 10 Low items."
+            "Hydro Package Discrepancy Report: 8 High, 12 Medium, 10 Low items."
+          ],
+          [
+            "18:48 / 21:19",
+            "Received",
+            "Jose Salaises; Ken Benoit",
+            "12/2 daily reports."
           ]
         ]
       }
@@ -430,8 +448,8 @@
           ],
           [
             "16",
-            "Give Joel the date for the Encore technician to be on site for flare assembly (a few days' notice needed).",
-            "West Tech",
+            "Encore technician for flare assembly guidance (not commissioning): Joel had him down for Wed 12/9. I told Joel we will give good notice once we are ready.",
+            "Davy / Joel Schweers",
             "TBD",
             {
               "chip": "open",
@@ -469,7 +487,7 @@
             }
           ],
           [
-            "19",
+            "19A",
             "Reconcile the project number: SOW Rev 3 Appendix A flags NWM6010626 vs NWM6011125.",
             "Joel Schweers / Tegre",
             "TBD",

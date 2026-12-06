@@ -1,0 +1,612 @@
+{
+  "type": "daily",
+  "title": "Daily Chief Inspector Report",
+  "reportNo": "CIR-D-2026-12-01",
+  "date": "Tuesday, December 1, 2026",
+  "weather": "Not recorded",
+  "shift": "Not recorded",
+  "contractor": "West Tech Energy — Jose Salaises, Director of Operations",
+  "sections": [
+    {
+      "heading": "Summary of the Day",
+      "paragraphs": [
+        "Joel asked when we want the Encore technician on site for flare assembly guidance (he had him down for 12/9); I told him we will give good notice once we are ready. Tegre issued the updated VRU & flare master model, and Lucas Hoperich forwarded the fuel gas rerouting for review.",
+        "Jose pointed us to TTN1-FDN-0012-VRU Detail 15 and the Encore GA for the flare base bolt pattern, and Ken Benoit sent his civil review. West Tech's and Ken's 12/1 daily reports were sent by email; field data is not in my sources."
+      ]
+    },
+    {
+      "heading": "Safety & H₂S",
+      "table": {
+        "columns": [
+          [
+            "Item",
+            30
+          ],
+          [
+            "Status",
+            14
+          ],
+          [
+            "Details",
+            56
+          ]
+        ],
+        "rows": [
+          [
+            "Safety observations",
+            {
+              "chip": "open",
+              "text": "NOT RECORDED"
+            },
+            "No safety information in today's sources. Walkdown Pro daily safety scope has no entries."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Manpower & Equipment",
+      "table": {
+        "columns": [
+          [
+            "Company / Craft",
+            34
+          ],
+          [
+            "Count",
+            12
+          ],
+          [
+            "Assigned Task",
+            54
+          ]
+        ],
+        "rows": [
+          [
+            "West Tech — all crafts",
+            "Not recorded",
+            "West Tech daily report sent by email; PDF not in my sources."
+          ],
+          [
+            {
+              "chip": "open",
+              "text": "TOTAL HEADCOUNT"
+            },
+            "Not recorded",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Work Performed by Area",
+      "table": {
+        "columns": [
+          [
+            "Area",
+            20
+          ],
+          [
+            "Work Performed Today",
+            60
+          ],
+          [
+            "Status",
+            20
+          ]
+        ],
+        "rows": [
+          [
+            "Civil / Foundations",
+            "Jose confirmed the flare foundation is TTN1-FDN-0012-VRU Detail 15, with the base bolt pattern on Encore GA 260095-ENV061860-GA001D. Ken Benoit completed a civil review.",
+            {
+              "chip": "open",
+              "text": "NOT RECORDED"
+            }
+          ],
+          [
+            "Structural Steel",
+            "Platforms deferred to January per schedule.",
+            {
+              "chip": "open",
+              "text": "JANUARY"
+            }
+          ],
+          [
+            "Piping",
+            "Fuel gas reroute under review (Lucas Hoperich forwarded the rerouting). Tegre issued the VRU & flare master model IFC Rev 1 (11/30) and an update 12/1.",
+            {
+              "chip": "ok",
+              "text": "8\" WELDED OUT"
+            }
+          ],
+          [
+            "Flare Erection",
+            "Existing flare base plate holes (3/4\") to be drilled to 15/16\" for the new anchors.",
+            {
+              "chip": "open",
+              "text": "NOT STARTED"
+            }
+          ],
+          [
+            "Electrical & Controls",
+            "May start now; completion in January.",
+            {
+              "chip": "open",
+              "text": "NOT STARTED"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Weld Production & NDE",
+      "table": {
+        "columns": [
+          [
+            "Line / Iso",
+            22
+          ],
+          [
+            "Welders",
+            10
+          ],
+          [
+            "Welds",
+            10
+          ],
+          [
+            "Weld Inches",
+            13
+          ],
+          [
+            "RT Shots",
+            11
+          ],
+          [
+            "Rejects",
+            10
+          ],
+          [
+            "Stencils / Remarks",
+            24
+          ]
+        ],
+        "rows": [
+          [
+            "All lines",
+            "Not recorded",
+            "Not recorded",
+            "Not recorded",
+            "Not recorded",
+            "Not recorded",
+            ""
+          ],
+          [
+            {
+              "chip": "open",
+              "text": "DAY TOTAL"
+            },
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "Cumulative per weld log"
+          ]
+        ]
+      },
+      "note": "Weld data not available in today's sources."
+    },
+    {
+      "heading": "Inspections, Tests & Hold Points",
+      "paragraphs": [
+        "No inspections or tests recorded in today's sources."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Materials & Deliveries",
+      "bullets": [
+        "No deliveries recorded."
+      ]
+    },
+    {
+      "heading": "Issues, Delays, RFIs & Change Orders",
+      "table": {
+        "columns": [
+          [
+            "Ref.",
+            10
+          ],
+          [
+            "Issue",
+            50
+          ],
+          [
+            "Impact",
+            20
+          ],
+          [
+            "Status",
+            20
+          ]
+        ],
+        "rows": [
+          [
+            "Fuel gas",
+            "Combustor shutdown not available; fuel gas piping being rerouted through the rack. Routing reviewed this morning and walked down with West Tech. Red-lined spools on hold until revised ISOs, BOM and P&IDs are issued.",
+            "Piping scope and schedule",
+            {
+              "chip": "block",
+              "text": "HOLD"
+            }
+          ],
+          [
+            "Change order",
+            "Fuel gas redesign may change contractor scope. Any added or changed work to be discussed and approved before it proceeds.",
+            "Scope / cost TBD",
+            {
+              "chip": "open",
+              "text": "WATCH"
+            }
+          ],
+          [
+            "RFI 12",
+            "Flare anchor bolts: details received 11/25 — 7/8\" F1554 Gr 36, 2 per leg, 15\" embedment, 4\" projection, shear hairpin per leg; base plate holes to be drilled 3/4\" → 15/16\". Updated detail drawing pending.",
+            "Flare foundation",
+            {
+              "chip": "open",
+              "text": "DETAIL PENDING"
+            }
+          ],
+          [
+            "Standby",
+            "None reported.",
+            "—",
+            {
+              "chip": "ok",
+              "text": "NONE"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Correspondence",
+      "table": {
+        "columns": [
+          [
+            "Time",
+            12
+          ],
+          [
+            "Sent / Received",
+            14
+          ],
+          [
+            "From → To",
+            26
+          ],
+          [
+            "Subject / Key Point",
+            48
+          ]
+        ],
+        "rows": [
+          [
+            "08:06 – 08:27",
+            "Received / Sent",
+            "Joel ↔ Davy, Ruben",
+            "Encore technician visit for assembly guidance (proposed 12/9); I will give notice when ready."
+          ],
+          [
+            "10:55 / 16:20",
+            "Received",
+            "Joel (Tegre) → Davy",
+            "TP1 VRU & flare master model IFC Rev 1 (11/30) and 12/1 update."
+          ],
+          [
+            "12:03",
+            "Received",
+            "Lucas Hoperich → Davy",
+            "FW: Rerouting for the new flare fuel gas line."
+          ],
+          [
+            "16:34",
+            "Received",
+            "Jose Salaises → Davy, Ken",
+            "Flare foundation: TTN1-FDN-0012-VRU Detail 15; base bolt pattern on Encore GA001D Rev 0."
+          ],
+          [
+            "17:04",
+            "Received",
+            "Ken Benoit → Davy",
+            "Civil review (docx)."
+          ],
+          [
+            "19:07 / 19:57",
+            "Received",
+            "Jose Salaises; Ken Benoit",
+            "12/1 daily reports."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Open Action Items",
+      "table": {
+        "columns": [
+          [
+            "#",
+            6
+          ],
+          [
+            "Action",
+            50
+          ],
+          [
+            "Owner",
+            16
+          ],
+          [
+            "Due",
+            14
+          ],
+          [
+            "Status",
+            14
+          ]
+        ],
+        "rows": [
+          [
+            "1",
+            "Submit outstanding scatter sheet and weekly update. Scatter sheet and crew roster (11/20–11/25) received 08:57; weekly update not confirmed.",
+            "West Tech",
+            "11/20",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "5",
+            "Coordinate any Saturday work with Davy.",
+            "Contractor",
+            "Before work",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "6",
+            "Identify project lead and QA/QC contact; clarify weld mapping, bolt-ups and hydrotest package responsibility. Crew roster R1 (11/22) names Sergio Corral (Superintendent), Efren Garay (Supervisor) and Cesar Garcia (QA/QC); responsibilities still to clarify.",
+            "West Tech",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "7",
+            "Provide daily headcount, task assignments, work plan, prior-day accomplishments and end-of-day weld production. Reports received 11/20, 11/21 and 11/23; line/iso, shots and reader sheets missing.",
+            "Contractor",
+            "Daily",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "9",
+            "Confirm safety coverage, fit testing for work under air, and air trailer inspection.",
+            "Contractor",
+            "Before air work",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "10",
+            "Provide BOM information and cross-reference delivered materials.",
+            "Project team / Contractor",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "12",
+            "Coordinate documentation requests for FCO closeout, PSSR and commissioning through Rebecca.",
+            "Contractor",
+            "Ongoing",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "14",
+            "Confirm survey benchmark, vertical datum and governing civil revision. Tegre response received 11/21 and forwarded to West Tech; confirm it answers the layout questions.",
+            "Joel Schweers / Tegre",
+            "Before staking",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "15",
+            "Flare anchor bolts (RFI 12). Anchor details received 11/25: (2) 7/8\" F1554 Gr 36 anchors per leg (6 total) with heavy hex nut and washer, 1'-9\" long, 15\" embedment, 4\" projection, 15/16\" holes, plus (1) shear hairpin per leg. Updated detail drawing still to be issued. Confirm on the drawing: total length 1'-9\" vs 15\" embedment + 4\" projection (19\"), and who furnishes the anchors and hairpins.",
+            "Joel Schweers / Tegre",
+            "Before placement",
+            {
+              "chip": "open",
+              "text": "DETAIL PENDING"
+            }
+          ],
+          [
+            "16",
+            "Encore technician for flare assembly guidance (not commissioning): Joel had him down for Wed 12/9. I told Joel we will give good notice once we are ready.",
+            "Davy / Joel Schweers",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "17",
+            "Send West Tech the MPLX NG&NGL weekly man-hour safety report form.",
+            "Joel / Ruben",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "18",
+            "Fuel gas tie-in: combustor shutdown not available, so the fuel gas line is being rerouted through the rack. Routing reviewed 11/24 and walked down with West Tech; Tegre to issue new ISOs, revised BOM and updated P&IDs.",
+            "Joel Schweers / Tegre",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "AWAITING TEGRE"
+            }
+          ],
+          [
+            "19",
+            "Do not fabricate the red-lined fuel gas spools: 1\"-FG-12010-151, 1\"-FG-12010-151S, 1\"-FG-12012-151, 2\"-FG-12013-151S, 2\"-FG-12120-151 sheet 3, and EXIST 2\"-FG-13003-151 tie-in (JRS Rev 0, 11/23/26). 8\"-FL-12100-151S and 2\"-FG-12120-151 sheets 1–2 may proceed.",
+            "West Tech",
+            "Until revised ISOs",
+            {
+              "chip": "block",
+              "text": "HOLD"
+            }
+          ],
+          [
+            "19A",
+            "Reconcile the project number: SOW Rev 3 Appendix A flags NWM6010626 vs NWM6011125.",
+            "Joel Schweers / Tegre",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "20",
+            "Confirm the authorized tie-ins: SOW Rev 3 §3.1 lists five tie-in systems; §3.1.3 says four. Pilot gas tie-in basis has changed (PCO-01).",
+            "Joel Schweers",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "21",
+            "Submit QC documents for MPLX review: WPS/PQR, welder qualifications, NDE procedures, pressure-test limits, hold points and coating inspection plan (SOW Rev 3 §3.1.6).",
+            "West Tech",
+            "Before testing",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "22",
+            "Provide concrete testing and send results to MPLX; confirm dimensions, elevations, anchor bolt patterns and vendor loads at the MPLX hold point before each pour (SOW Rev 3 §3.1.1).",
+            "West Tech",
+            "Before first pour",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "23",
+            "Field-drill the existing flare base plate holes from 3/4\" to 15/16\" for the 7/8\" anchors (2 per leg) once the updated detail is issued.",
+            "West Tech",
+            "After detail issued",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "24",
+            "Confirm Encore accepts field drilling of the flare base plates (vendor equipment).",
+            "Joel Schweers / Encore",
+            "Before drilling",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "25",
+            "Provide hold markup DWG. 2, referenced on the red-lined ISOs (only DWG. 1 received).",
+            "Joel Schweers",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "26",
+            "Confirm the RT requirement in writing: IFC ISO title blocks show X-ray qty 20%; MPLX has directed 100%. Update ISOs or issue written direction to West Tech.",
+            "Joel Schweers / MPLX",
+            "Before RT 11/30",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "27",
+            "RT of all 55 welds on 8\"-FL-12100-151S Mon 11/30: West Tech to have weld map, weld numbers and welder stencils ready for NDE; reader sheets to MPLX after shooting.",
+            "West Tech / NDE",
+            "11/30",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "28",
+            "Follow up with the I&E contractor: establish their start date and confirm all of their materials are on hand.",
+            "Davy",
+            "11/30",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "29",
+            "Touch base with engineering on the revised fuel gas line IFC ISOs (status and issue date).",
+            "Davy / Tegre",
+            "11/30",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ]
+        ]
+      },
+      "note": "Items carry forward daily; completed items show DONE for one report, then drop. Numbers are never reused. Scope reference: MPLX SOW Rev 3 (10/22/26)."
+    },
+    {
+      "heading": "Plan for Next Work Day",
+      "bullets": [
+        "Wed 12/2: hydro package review for 8\"-FL-12100-151S."
+      ]
+    }
+  ]
+}

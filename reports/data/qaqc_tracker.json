@@ -259,6 +259,11 @@
           "date": "2026-12-02",
           "status": "SUBMITTED",
           "note": "8\" package submitted; reviewed 12/2 — 30 discrepancies, 8 hold the hydro"
+        },
+        {
+          "date": "2026-12-03",
+          "status": "SUBMITTED",
+          "note": "Rev 1 resubmitted 12/3; updated discrepancy report issued; review in progress. Sheet 5 confirmed in IFC set."
         }
       ]
     },

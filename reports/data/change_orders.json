@@ -3,7 +3,7 @@
     {
       "no": "PCO-01",
       "title": "Fuel gas tie-in reroute (no combustor shutdown)",
-      "status": "POTENTIAL — PENDING DRAWINGS",
+      "status": "REVISED IFC ISSUED — PRICING PENDING",
       "chip": "open",
       "events": [
         {
@@ -25,13 +25,19 @@
         {
           "date": "2026-11-25",
           "text": "I reviewed the hold markups (JRS Rev 0, 11/23/26): \"Piping on Hold\" DWG. 1 and red-lined IFC ISOs. On hold: 1\"-FG-12010-151, 1\"-FG-12010-151S, 1\"-FG-12012-151, 2\"-FG-12013-151S, 2\"-FG-12120-151 sheet 3 of 3, and EXIST 2\"-FG-13003-151 tie-in. 8\"-FL-12100-151S (6 sheets) and 2\"-FG-12120-151 sheets 1–2 not marked."
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Operations (Don Lauritsen, Lucas Hoperich) and Eric Miller approved the reroute; Tegre issued the revised 3D model, ISOs, BOM and piping plans to Procore."
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Joel: the revised 2\" fuel gas line is to be fabricated, tested and ready to set by 12/18, then installed in the rack in early January (H₂S-restricted area, personnel under air, critical lift)."
         }
       ],
       "open": [
-        "West Tech to list any affected spools fabricated or partly fabricated before the hold.",
-        "Hold markup DWG. 2 (referenced on most red-lined ISOs) — not received.",
-        "Updated ISOs, revised BOM and P&IDs from Tegre/MPLX — not yet received.",
-        "West Tech to price added or changed work; written MPLX authorization before it proceeds."
+        "West Tech to list any affected spools fabricated before the hold.",
+        "West Tech to price the changed work (revised 2\" line, January rack install under air with critical lift); written MPLX authorization before it proceeds."
       ]
     }
   ]
