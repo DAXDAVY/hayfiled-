@@ -77,7 +77,10 @@ def main():
 
     if not os.path.isfile(a.file):
         sys.exit(f"File not found: {a.file}")
-    token, phone_id = env("WA_TOKEN"), env("WA_PHONE_ID")
+    # In a Claude cloud environment the real token is saved as a network secret
+    # and added to requests by the proxy, so a placeholder is fine there.
+    token = os.environ.get("WA_TOKEN") or "proxy-injected"
+    phone_id = env("WA_PHONE_ID")
 
     if a.template:
         send(token, phone_id, {"to": a.to, "type": "template",
