@@ -5,7 +5,8 @@
     {
       "line": "8\"-FL-12100-151S",
       "sheets": 6,
-      "welds": 55
+      "welds": 55,
+      "hold": "FA SPOOLS HOLD"
     },
     {
       "line": "2\"-FG-12120-151",
