@@ -1,0 +1,768 @@
+{
+  "type": "daily",
+  "title": "Daily Chief Inspector Report",
+  "reportNo": "CIR-D-2026-12-12",
+  "date": "Saturday, December 12, 2026",
+  "weather": "Not recorded",
+  "shift": "Not recorded",
+  "contractor": "West Tech Energy — Jose Salaises, Director of Operations",
+  "sections": [
+    {
+      "heading": "Summary of the Day",
+      "paragraphs": [
+        "Today I completed the pre-test review of West Tech's fuel gas hydro package (78 pages: isos, weld maps, WPS / PQR, WPQs, XTech RT and PT reports, NDE certifications, trace maps and MTRs) for 2\"-FG-12010, 2\"-FG-12120, 2\"-FG-12121 and 4\"-FG-13041. I found 6 critical items to clear before the hydro and 21 corrections, and I am returning the package to West Tech.",
+        "The critical items: the test pressure has not been issued by MPLX Engineering; the EFB RT report is dated 12/5 but accepts four welds the weld map shows were made on 12/8; the EFB RT and PT reports are titled for a different job (\"Ralphie 7 Unit 7UH flare project\"); the threadolet PT report has the wrong IDs, size and acceptance code (API 1104 instead of B31.3); three threadolet welds are on no weld map and have no NDE; and MTRs are missing for one pipe heat, two flange heats and the 4\" pipe. The welder qualification gaps from the 8\" package are repeated here, and there is still no welder continuity log."
+      ]
+    },
+    {
+      "heading": "Safety & H₂S",
+      "table": {
+        "columns": [
+          [
+            "Item",
+            30
+          ],
+          [
+            "Status",
+            14
+          ],
+          [
+            "Details",
+            56
+          ]
+        ],
+        "rows": [
+          [
+            "Safety observations",
+            {
+              "chip": "open",
+              "text": "NOT RECORDED"
+            },
+            "No safety information in today's sources."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Manpower & Equipment",
+      "table": {
+        "columns": [
+          [
+            "Company / Craft",
+            34
+          ],
+          [
+            "Count",
+            12
+          ],
+          [
+            "Assigned Task",
+            54
+          ]
+        ],
+        "rows": [
+          [
+            "West Tech — all crafts",
+            "Not recorded",
+            "No West Tech daily report in my sources."
+          ],
+          [
+            "XTech NDT",
+            "Not recorded",
+            "RT / PT on fuel gas welds (shoots 12/5 and 12/9 per package)."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Work Performed by Area",
+      "table": {
+        "columns": [
+          [
+            "Area",
+            20
+          ],
+          [
+            "Work Performed Today",
+            60
+          ],
+          [
+            "Status",
+            20
+          ]
+        ],
+        "rows": [
+          [
+            "Civil / Foundations",
+            "No field information in today's sources.",
+            {
+              "chip": "open",
+              "text": "NOT RECORDED"
+            }
+          ],
+          [
+            "Structural Steel",
+            "No work (Sunday).",
+            {
+              "chip": "open",
+              "text": "—"
+            }
+          ],
+          [
+            "Piping",
+            "Fuel gas lines fabricated and NDE'd (welds dated 11/24 – 12/8 on weld maps); fuel gas hydro package reviewed — 6 critical items. FA spools on hold.",
+            {
+              "chip": "block",
+              "text": "HYDRO ON HOLD"
+            }
+          ],
+          [
+            "Flare Erection",
+            "Flare tower set planned Mon 12/14 (lift plan 3300-LFT-001 Rev 01).",
+            {
+              "chip": "open",
+              "text": "PLANNED 12/14"
+            }
+          ],
+          [
+            "Electrical & Controls",
+            "No field information in today's sources.",
+            {
+              "chip": "open",
+              "text": "NOT RECORDED"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Weld Production & NDE",
+      "table": {
+        "columns": [
+          [
+            "Line / Iso",
+            22
+          ],
+          [
+            "Welders",
+            10
+          ],
+          [
+            "Welds",
+            10
+          ],
+          [
+            "Weld Inches",
+            13
+          ],
+          [
+            "RT Shots",
+            11
+          ],
+          [
+            "Rejects",
+            10
+          ],
+          [
+            "Stencils / Remarks",
+            24
+          ]
+        ],
+        "rows": [
+          [
+            "FG lines (4)",
+            "PH, RM",
+            "Not recorded",
+            "Not recorded",
+            "Per package",
+            "Not stated",
+            "Isos 67 welds vs 64 mapped; 3 threadolets unmapped, no NDE"
+          ],
+          [
+            {
+              "chip": "open",
+              "text": "STATUS"
+            },
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "EFB RT report date conflict; reports name another job"
+          ]
+        ]
+      },
+      "note": "Fuel gas weld counts come from the package; the weld log line list still reflects the original fuel gas isos and will be updated from the revised IFC."
+    },
+    {
+      "heading": "Inspections, Tests & Hold Points",
+      "paragraphs": [
+        "I issued the fuel gas pre-test hydro package review (12/12): 6 critical, 21 corrections across weld maps / isos, NDE reports, NDE certifications, welder qualifications, WPS / PQR and MTRs. Fuel gas hydro on hold."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Materials & Deliveries",
+      "bullets": [
+        "MTR gaps on fuel gas lines (action 51)."
+      ]
+    },
+    {
+      "heading": "Issues, Delays, RFIs & Change Orders",
+      "table": {
+        "columns": [
+          [
+            "Ref.",
+            10
+          ],
+          [
+            "Issue",
+            50
+          ],
+          [
+            "Impact",
+            20
+          ],
+          [
+            "Status",
+            20
+          ]
+        ],
+        "rows": [
+          [
+            "FG hydro",
+            "Fuel gas hydro package: 6 critical items (test pressure, RT date conflict, reports name another job, PT report errors, unmapped threadolets, missing MTRs).",
+            "Fuel gas hydro / 12/18 target",
+            {
+              "chip": "block",
+              "text": "HOLD"
+            }
+          ],
+          [
+            "Arrestors",
+            "FA-12100A/B: length differs from drawing (~4\" short), no TIT ports; TITs to be added in piping; FA spools on hold.",
+            "8\" line install / hydro",
+            {
+              "chip": "block",
+              "text": "HOLD"
+            }
+          ],
+          [
+            "Flare set",
+            "Flare set moved to 12/14 per lift plan; strength release, lift plan approval and Encore technician needed.",
+            "Flare erection",
+            {
+              "chip": "open",
+              "text": "PLANNED"
+            }
+          ],
+          [
+            "Hydro",
+            "8\" hydro package Rev 1 review in progress.",
+            "Hydro schedule",
+            {
+              "chip": "open",
+              "text": "IN REVIEW"
+            }
+          ],
+          [
+            "I&E RFI",
+            "Panel delivery / mounting location; SWRK-3110 full. Answer due COB 12/7.",
+            "I&E start",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "Change orders",
+            "PCO-01 fuel gas reroute — pricing not yet received.",
+            "Scope / cost TBD",
+            {
+              "chip": "open",
+              "text": "WATCH"
+            }
+          ],
+          [
+            "Standby",
+            "None reported.",
+            "—",
+            {
+              "chip": "ok",
+              "text": "NONE"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Correspondence",
+      "table": {
+        "columns": [
+          [
+            "Time",
+            12
+          ],
+          [
+            "Sent / Received",
+            14
+          ],
+          [
+            "From → To",
+            26
+          ],
+          [
+            "Subject / Key Point",
+            48
+          ]
+        ],
+        "rows": [
+          [
+            "12/12",
+            "Issued",
+            "Davy → West Tech (via project folder)",
+            "Pre-test hydro package review, fuel gas lines: 6 critical, 21 corrections — returned for correction."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Open Action Items",
+      "table": {
+        "columns": [
+          [
+            "#",
+            6
+          ],
+          [
+            "Action",
+            50
+          ],
+          [
+            "Owner",
+            16
+          ],
+          [
+            "Due",
+            14
+          ],
+          [
+            "Status",
+            14
+          ]
+        ],
+        "rows": [
+          [
+            "1",
+            "Submit outstanding scatter sheet and weekly update. Scatter sheet and crew roster (11/20–11/25) received 08:57; weekly update not confirmed.",
+            "West Tech",
+            "11/20",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "5",
+            "Coordinate any Saturday work with Davy.",
+            "Contractor",
+            "Before work",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "6",
+            "Identify project lead and QA/QC contact; clarify weld mapping, bolt-ups and hydrotest package responsibility. Crew roster R1 (11/22) names Sergio Corral (Superintendent), Efren Garay (Supervisor) and Cesar Garcia (QA/QC); responsibilities still to clarify.",
+            "West Tech",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "7",
+            "Provide daily headcount, task assignments, work plan, prior-day accomplishments and end-of-day weld production. Reports received 11/20, 11/21 and 11/23; line/iso, shots and reader sheets missing.",
+            "Contractor",
+            "Daily",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "9",
+            "Confirm safety coverage, fit testing for work under air, and air trailer inspection.",
+            "Contractor",
+            "Before air work",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "10",
+            "Provide BOM information and cross-reference delivered materials.",
+            "Project team / Contractor",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "12",
+            "Coordinate documentation requests for FCO closeout, PSSR and commissioning through Rebecca.",
+            "Contractor",
+            "Ongoing",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "14",
+            "Confirm survey benchmark, vertical datum and governing civil revision. Tegre response received 11/21 and forwarded to West Tech; confirm it answers the layout questions.",
+            "Joel Schweers / Tegre",
+            "Before staking",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "16",
+            "Encore technician for flare assembly guidance (not commissioning): Joel had him down for Wed 12/9. I told Joel we will give good notice once we are ready.",
+            "Davy / Joel Schweers",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "17",
+            "Send West Tech the MPLX NG&NGL weekly man-hour safety report form.",
+            "Joel / Ruben",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "19A",
+            "Reconcile the project number: SOW Rev 3 Appendix A flags NWM6010626 vs NWM6011125.",
+            "Joel Schweers / Tegre",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "20",
+            "Confirm the authorized tie-ins: SOW Rev 3 §3.1 lists five tie-in systems; §3.1.3 says four. Pilot gas tie-in basis has changed (PCO-01).",
+            "Joel Schweers",
+            "TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "21",
+            "Submit QC documents for MPLX review: WPS/PQR, welder qualifications, NDE procedures, pressure-test limits, hold points and coating inspection plan (SOW Rev 3 §3.1.6).",
+            "West Tech",
+            "Before testing",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "22",
+            "Provide concrete testing and send results to MPLX; confirm dimensions, elevations, anchor bolt patterns and vendor loads at the MPLX hold point before each pour (SOW Rev 3 §3.1.1).",
+            "West Tech",
+            "Before first pour",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "23",
+            "Field-drill the existing flare base plate holes from 3/4\" to 15/16\" for the 7/8\" anchors (2 per leg) once the updated detail is issued.",
+            "West Tech",
+            "After detail issued",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "24",
+            "Confirm Encore accepts field drilling of the flare base plates (vendor equipment).",
+            "Joel Schweers / Encore",
+            "Before drilling",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "26",
+            "Confirm the RT requirement in writing: IFC ISO title blocks show X-ray qty 20%; MPLX has directed 100%. Update ISOs or issue written direction to West Tech. West Tech weld maps show X-ray 100%.",
+            "Joel Schweers / MPLX",
+            "Before RT 11/30",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "27",
+            "RT of 8\"-FL-12100-151S: RT report in the hydro package lists 32 welds (header says 33). MH-28 (Sh 4 wd 43) and the 2\" butt weld on Sh 4 (wd 38) have no RT; crew to return for 4 welds. Report not signed by the Company Rep.",
+            "West Tech / NDE",
+            "11/30",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "28",
+            "I&E contractor: C&G Electrical (Hector Armendariz) is mobilizing equipment and material Mon 12/7; panel delivery and mounting questions open (action 37).",
+            "Davy",
+            "11/30",
+            {
+              "chip": "open",
+              "text": "PARTIAL"
+            }
+          ],
+          [
+            "30",
+            "Hydro package for 8\"-FL-12100-151S: Ken sent my discrepancy report to Jose 12/3 (start with the High items); West Tech resubmitted the package (Rev 1) and Ken sent an updated discrepancy report 12/3 — Rev 1 review to be completed. Tegre confirmed iso Sheet 5 is in the issued IFC set (missing only from the contractor package).",
+            "West Tech",
+            "Before hydro",
+            {
+              "chip": "open",
+              "text": "REV 1 IN REVIEW"
+            }
+          ],
+          [
+            "31",
+            "RT the welds missing from the RT report: MH-28 (Sh 4 wd 43) and the Sh 4 wd 38 2\" butt weld (give it an MH number); reconcile the weld count and IDs (MH-30P / PT-15, duplicate PT-8).",
+            "West Tech / NDE",
+            "Before hydro",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "32",
+            "Confirm the hydro test pressure, medium, hold time and boundary. Reference only: B31.3 345.4.2 gives 1.5 × 285 psig = 427.5 psig minimum. Confirm isolation or rating of DA-12100A/B, the flow meter, PIT-12100 and ball valves.",
+            "Tegre / Joel Schweers",
+            "Before hydro",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "33",
+            "Provide the production WPS/PQR actually used (as-welded), certified by West Tech; complete both WPQs; accept welder PH's qualification by others (B31.3 328.2.3) with a continuity log, or requalify. Fuel gas package (12/12) repeats the findings: PH WPQ from Energy Transfer, stencil mismatches, Molinar WPQ certified by Fusion Services, no continuity log, WPS/PQR date conflicts.",
+            "West Tech",
+            "Before further welding",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "34",
+            "Provide a corrected MTR for heat 3DR06 (8\" 150# RFWN) with valid hardness, and missing MTRs / CoCs for NACE pressure parts (nipples, plugs, bushing, valves, B7M / 2HM bolting, gaskets, arrestors, flow meter); add them to the heat maps.",
+            "West Tech",
+            "Before turnover",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "36",
+            "Plan the 2\" fuel gas line rack installation (early January): restricted H₂S area, personnel under air and a critical lift — respiratory plan, air trailer, fit testing and critical lift plan.",
+            "West Tech / MPLX",
+            "Before January install",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "37",
+            "Answer C&G Electrical's RFI: delivery status and location of CP-12110 (camera panel), VFD-12100 (blower VFD) and BMS-12100 (flare BMS); mounting location, since rack SWRK-3110 is full.",
+            "Pat Schmidt / MPLX",
+            "12/7",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "38",
+            "Underground conduit: rigid conduit, wrapped — PVC not acceptable. Verify before the duct bank concrete pour.",
+            "C&G Electrical / West Tech",
+            "Before duct bank pour",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "39",
+            "Verify the flare anchor bolt layout against Encore template 260095-T01-001 and TTN1-FDN-0012 Rev 1 (Detail 15, Note 3) before the flare foundation pour.",
+            "West Tech / Davy",
+            "Before flare pour",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "40",
+            "Review West Tech's revised construction schedule (DD 12-05-26) against the 12/18 targets.",
+            "Davy",
+            "12/7",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "41",
+            "Confirm the concrete strength release (cylinder breaks / engineering) for the flare foundation before the 12/14 flare set.",
+            "West Tech / Tegre",
+            "Before 12/14",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "42",
+            "The flare set is now planned for Mon 12/14 (lift plan 3300-LFT-001 Rev 01). Give Joel notice now so the Encore technician is on site for assembly guidance.",
+            "Davy",
+            "ASAP",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "43",
+            "Confirm the supplied detonation arrestors FA-12100A/B (Protectoseal UCA-150AD-300DS…) match the specified model and rating; clarify the manufacturer's burn-time rating and operating limits.",
+            "Fernando",
+            "Before install",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "44",
+            "Issue the details for the new TITs downstream of FA-12100A and FA-12100B (8\"-FL-12100-151S Sh 3 and 4): dimension X (flange face to TIT C/L), olet size/type and thermowell size; revise BOM, weld map and instrument index. Spools on hold until issued (my redline 12/11).",
+            "Tegre / Joel Schweers",
+            "ASAP",
+            {
+              "chip": "block",
+              "text": "HOLD"
+            }
+          ],
+          [
+            "45",
+            "Arrestors are about 4\" shorter than the drawing: confirm the spool fit-up / closure adjustment. If the arrestor spools are already fabricated, the new olet welds need RT and must be added to the 8\" hydro package and weld map.",
+            "West Tech / Tegre",
+            "Before install",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "46",
+            "Review lift plan 3300-LFT-001 Rev 01 (flare tower set 12/14, Liebherr LTM 1120-4.1, 60 ft radius, 46.9% of capacity) and confirm MPLX approval, ground / outrigger support and exclusion zone.",
+            "Davy / MPLX",
+            "Before 12/14",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "47",
+            "Correct and resubmit the fuel gas hydro package (2\"-FG-12010, 2\"-FG-12120, 2\"-FG-12121, 4\"-FG-13041): 6 critical items and 21 corrections in my 12/12 pre-test review. Hydro on hold until the critical items are closed.",
+            "West Tech / XTech NDT",
+            "Before FG hydro",
+            {
+              "chip": "block",
+              "text": "HOLD"
+            }
+          ],
+          [
+            "48",
+            "Issue the fuel gas hydro test pressure (reference only: B31.3 ≈ 428 psig = 1.5 × 285) and test-limit drawing; isolate or remove PCV-12011 and PI-12011 for the test.",
+            "MPLX Engineering / Joel Schweers",
+            "Before FG hydro",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "49",
+            "XTech NDT: re-shoot or correct the EFB RT report (dated 12/5 but accepts EFB13–16 welded 12/8); confirm in writing that reports titled \"Ralphie 7 Unit 7UH flare project\" (AFE 26-0039) are Titan 1 welds; correct the threadolet PT report (IDs, size, B31.3 acceptance); justify IQI selection or re-shoot.",
+            "XTech NDT",
+            "Before FG hydro",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "50",
+            "Fuel gas threadolets with no weld map or NDE: 2\"-FG-12121 Sh 1 weld 3 and 4\"-FG-13041 welds 5 and 10 (isos 67 welds vs 64 mapped). Map, PT and record, or correct the iso / BOM.",
+            "West Tech",
+            "Before FG hydro",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "51",
+            "Provide missing MTRs: 2\" XS pipe heat 71288, 2\" WN flange heats DVU and DOSO, and the 4\" STD pipe on 4\"-FG-13041 (record its heat on the trace map).",
+            "West Tech",
+            "Before FG hydro",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ]
+        ]
+      },
+      "note": "Items carry forward daily; completed items show DONE for one report, then drop. Numbers are never reused. Scope reference: MPLX SOW Rev 3 (10/22/26)."
+    },
+    {
+      "heading": "Plan for Next Work Day",
+      "bullets": [
+        "Mon 12/14: flare tower set (lift plan approval, strength release, Encore technician, anchor verification).",
+        "West Tech / XTech to work the critical items on both hydro packages; MPLX Engineering to issue test pressures.",
+        "12/18 target: fuel gas line fabricated and tested, structural foundations and pipe supports complete."
+      ]
+    }
+  ]
+}

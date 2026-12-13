@@ -60,6 +60,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL",
           "note": "WPQs for PH and RM received; PH qualified by Energy Transfer — acceptance / continuity log needed (H-8); WPQ fields incomplete"
+        },
+        {
+          "date": "2026-12-12",
+          "status": "PARTIAL",
+          "note": "No welder continuity log in either package; PH WPQ from another company; stencil mismatches"
         }
       ]
     },
@@ -215,6 +220,11 @@
           "date": "2026-12-02",
           "status": "PARTIAL",
           "note": "RT report lists 32 of 33 welds; MH-28 and Sh 4 wd 38 not shot; unsigned (H-4, H-5, M-7)"
+        },
+        {
+          "date": "2026-12-12",
+          "status": "PARTIAL",
+          "note": "Fuel gas RT / PT reports: date conflict, wrong job title, PT ID / acceptance errors, IQI questions (12/12)"
         }
       ]
     },
@@ -264,6 +274,11 @@
           "date": "2026-12-03",
           "status": "SUBMITTED",
           "note": "Rev 1 resubmitted 12/3; updated discrepancy report issued; review in progress. Sheet 5 confirmed in IFC set."
+        },
+        {
+          "date": "2026-12-12",
+          "status": "SUBMITTED",
+          "note": "8\" Rev 1 in review; fuel gas package (4 lines) reviewed 12/12 — 6 critical, 21 corrections"
         }
       ]
     },
