@@ -39,6 +39,44 @@
         "West Tech to list any affected spools fabricated before the hold.",
         "West Tech to price the changed work (revised 2\" line, January rack install under air with critical lift); written MPLX authorization before it proceeds."
       ]
+    },
+    {
+      "no": "PCO-02",
+      "title": "Roadway conduit concrete encasement",
+      "status": "PRICING REQUESTED",
+      "chip": "open",
+      "events": [
+        {
+          "date": "2026-12-07",
+          "text": "After discussion with me and Joel, Pat Schmidt requested West Tech / C&G pricing to encase the underground conduit crossing the roadway (TTN1-EE-1310) in red-dyed concrete from SWR-3110 to the flare."
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Randall Aaron flagged the existing road through the new flare area; if it stays in service, encasement is required."
+        }
+      ],
+      "open": [
+        "West Tech / C&G price; MPLX written authorization before work."
+      ]
+    },
+    {
+      "no": "PCO-03",
+      "title": "Reroute I&E tray cables underground; add 2\" spare conduit",
+      "status": "PRICING REQUESTED",
+      "chip": "open",
+      "events": [
+        {
+          "date": "2026-12-10",
+          "text": "Pat Schmidt requested pricing to reroute the aboveground tray cables (TTN1-EE-1310) into underground conduit in the 120 VAC UPS trench to SWRK-3120, with a credit for the tray work, to limit work in the high-H₂S area."
+        },
+        {
+          "date": "2026-12-11",
+          "text": "MPLX I&E added a 2\" spare conduit from SWRK-3110 to the north / south pipe rack."
+        }
+      ],
+      "open": [
+        "West Tech / C&G price including credit; MPLX written authorization before work."
+      ]
     }
   ]
 }

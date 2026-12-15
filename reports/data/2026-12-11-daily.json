@@ -325,6 +325,30 @@
             "Received",
             "West Tech (Southern Lifting and Hoisting)",
             "Lift plan 3300-LFT-001 Rev 01, flare tower set 12/14, for execution."
+          ],
+          [
+            "12:53 / 13:17",
+            "Received / Sent",
+            "Jose ↔ Davy",
+            "Lift plan for approval; I required MPLX lift plan form, rigger cards, operator certs — standard lift."
+          ],
+          [
+            "16:36 – 17:10",
+            "Sent / Received",
+            "Davy → team; Fernando, Joel",
+            "Arrestor TIT location: Ops Engineering agrees; Joel cancelled Encore RMA; thermowells downstream."
+          ],
+          [
+            "10:12",
+            "Received (cc)",
+            "Pat Schmidt → Jose, Hector",
+            "Add 2\" spare conduit SWRK-3110 to N/S pipe rack."
+          ],
+          [
+            "10:05",
+            "Received (cc)",
+            "Josh Hinkle",
+            "Titan 1 VRU bid package review (separate future VRU scope)."
           ]
         ]
       }
@@ -537,7 +561,7 @@
           ],
           [
             "28",
-            "I&E contractor: C&G Electrical (Hector Armendariz) is mobilizing equipment and material Mon 12/7; panel delivery and mounting questions open (action 37).",
+            "I&E contractor: C&G Electrical (Hector Armendariz) is mobilizing equipment and material Mon 12/7; panel delivery and mounting questions open (action 37). 12/8: I&E inspector Randall Aaron (Schmidt Industrial) on site through Friday; a dedicated I&E inspector identified.",
             "Davy",
             "11/30",
             {
@@ -567,12 +591,12 @@
           ],
           [
             "32",
-            "Confirm the hydro test pressure, medium, hold time and boundary. Reference only: B31.3 345.4.2 gives 1.5 × 285 psig = 427.5 psig minimum. Confirm isolation or rating of DA-12100A/B, the flow meter, PIT-12100 and ball valves.",
+            "Confirm the hydro test pressure, medium, hold time and boundary. Reference only: B31.3 345.4.2 gives 1.5 × 285 psig = 427.5 psig minimum. Confirm isolation or rating of DA-12100A/B, the flow meter, PIT-12100 and ball valves. Eric Miller (12/7): test pressure 1.5 × flange rating, max +5% / min −5%, 1-hour hold (low-pressure flare). Test boundary and isolation of in-line equipment still to confirm.",
             "Tegre / Joel Schweers",
             "Before hydro",
             {
               "chip": "open",
-              "text": "OPEN"
+              "text": "PARTIAL"
             }
           ],
           [
@@ -600,16 +624,6 @@
             "Plan the 2\" fuel gas line rack installation (early January): restricted H₂S area, personnel under air and a critical lift — respiratory plan, air trailer, fit testing and critical lift plan.",
             "West Tech / MPLX",
             "Before January install",
-            {
-              "chip": "open",
-              "text": "OPEN"
-            }
-          ],
-          [
-            "37",
-            "Answer C&G Electrical's RFI: delivery status and location of CP-12110 (camera panel), VFD-12100 (blower VFD) and BMS-12100 (flare BMS); mounting location, since rack SWRK-3110 is full.",
-            "Pat Schmidt / MPLX",
-            "12/7",
             {
               "chip": "open",
               "text": "OPEN"
@@ -666,6 +680,86 @@
             }
           ],
           [
+            "52",
+            "Encore anchor drawing error: drawing shows 3'-2 7/16\" but the flare leg as bolted measures 2'-5\". Encore (Juan Perez) to issue a corrected anchor layout; verify before the flare foundation pour / set.",
+            "Joel Schweers / Encore",
+            "Before flare set",
+            {
+              "chip": "block",
+              "text": "HOLD"
+            }
+          ],
+          [
+            "53",
+            "Underground conduit crossing the roadway (TTN1-EE-1310): encase in red-dyed concrete from SWR-3110 to the flare — West Tech / C&G to price the change (PCO-02).",
+            "West Tech / C&G Electrical",
+            "ASAP",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "54",
+            "Camera pier: confirm Detail 12 applies and provide base plate dimensions / thickness and anchor bolt diameter and spacing (my RFI 12/5).",
+            "Joel Schweers / Tegre",
+            "Before camera pier pour",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "55",
+            "Develop the January commissioning dates for the flare (Encore flare, Zeeco camera, MPLX flare meter).",
+            "Davy / Ruben / Joel",
+            "Before 12/18",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "56",
+            "Instruments: FIT-12012 datasheet tag does not match the P&ID; datasheets for TIT-12100A/B; status of the MPLX-procured FIT-12100 package (Morgan Anderson) — I asked Morgan for an update. 12/9: Encore confirmed the 4 RTDs for the arrestors shipped loose with the flare; Tegre issued P&ID set 12.04.26 (12012 instruments are the sweep gas system). Ruben asked for Morgan's update. 12/10: FIT-12011 and FIT-12012 delivered to the front trailer 12/8 (UPS); datasheets sent to Pat.",
+            "Davy / Joel / Pat Schmidt",
+            "ASAP",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "57",
+            "Existing road passes through the new flare components: confirm whether it is removed from service; if not, conduit crossing must be encased (Randall Aaron).",
+            "Joel Schweers / MPLX",
+            "Before conduit backfill",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "58",
+            "AIT-12100 LEL gas detector was not ordered — Joel ordering it 12/10. Track delivery for I&E installation.",
+            "Joel Schweers",
+            "Delivery TBD",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
+            "59",
+            "RIO-104 is in the high-H₂S area: coordinate access with Operations (fresh air) for I&E terminations; West Tech / C&G to price rerouting tray cables to underground conduit in the 120 VAC UPS trench to SWRK-3120 with a credit (PCO-03). 12/11: MPLX I&E also requested a 2\" spare conduit from SWRK-3110 to the N/S pipe rack.",
+            "Pat Schmidt / Operations / C&G",
+            "Before terminations",
+            {
+              "chip": "open",
+              "text": "OPEN"
+            }
+          ],
+          [
             "43",
             "Confirm the supplied detonation arrestors FA-12100A/B (Protectoseal UCA-150AD-300DS…) match the specified model and rating; clarify the manufacturer's burn-time rating and operating limits.",
             "Fernando",
@@ -677,8 +771,8 @@
           ],
           [
             "44",
-            "Issue the details for the new TITs downstream of FA-12100A and FA-12100B (8\"-FL-12100-151S Sh 3 and 4): dimension X (flange face to TIT C/L), olet size/type and thermowell size; revise BOM, weld map and instrument index. Spools on hold until issued (my redline 12/11).",
-            "Tegre / Joel Schweers",
+            "Issue the details for the new TITs downstream of FA-12100A and FA-12100B (8\"-FL-12100-151S Sh 3 and 4): dimension X (flange face to TIT C/L), olet size/type and thermowell size; revise BOM, weld map and instrument index. Spools on hold until issued (my redline 12/11). 12/11: Ops Engineering agreed; Joel cancelled Encore's RMA to drill the arrestors; Pat Schmidt to provide the thermowell model.",
+            "Tegre / Joel / Pat Schmidt",
             "ASAP",
             {
               "chip": "block",
@@ -697,7 +791,7 @@
           ],
           [
             "46",
-            "Review lift plan 3300-LFT-001 Rev 01 (flare tower set 12/14, Liebherr LTM 1120-4.1, 60 ft radius, 46.9% of capacity) and confirm MPLX approval, ground / outrigger support and exclusion zone.",
+            "Lift plan 3300-LFT-001 Rev 01 (flare tower set 12/14, LTM 1120-4.1, 46.9% of capacity): I classed it a standard lift and asked West Tech for the completed MPLX lift plan paperwork, rigger cards and crane operator certifications before the lift.",
             "Davy / MPLX",
             "Before 12/14",
             {
