@@ -1,0 +1,47 @@
+Subject: Titan 1 VRU/Flare - Hydro Package Pre-Test Review, Remaining Open Items
+
+Hello,
+
+Thank you for the responses on the hydro package. The corrected items are closed out. The items below are still open and need to be addressed before we can release the package for hydro. I have attached a marked-up copy of the package: the first page is an index, and each affected page has a red banner and yellow highlights showing exactly where the issue is. Page numbers below are from your original package.
+
+HOLD POINT
+A1 - Test pressure: understood that MPLX Engineering will issue the test pressure and temperature limits. The hydro will not proceed until that is received.
+
+WELD MAPS / ISOMETRICS
+B1 - 2"-FG-12121-151 Sheet 1, weld 3 (3/4" threadolet) - pages 8 and 26
+This weld is on the iso but has no weld ID on the weld map and no PT record. Please add it to the weld map and provide the PT report.
+
+B2 - 4"-FG-13041-151, welds 5 and 10 (1/2" LET at the tapped blinds) - pages 11 and 29
+Understood these have not been fabricated. Before the hydro, please either show these connections outside the test limits on the test-limit drawing, or fabricate, PT and add them to the weld map. Please also correct the iso weld list, which shows them as 1/2" LET welds while the BOM shows tapped blinds.
+
+B3 - DCFB-20 and DCFB-21 on 2"-FG-12121-151 - pages 8 and 26
+Clarification: DCFB-20 was welded 11/24/26 and DCFB-21 on 11/30/26, before Rev 0 of this iso was issued for construction on 12/3/26. These spools were fabricated ahead of the drawing revision. Please confirm the spools were checked against the IFC drawing (dimensions, fittings, weld locations), or document any rework.
+
+B4 - EFB-01 through EFB-12 on 2"-FG-12120-151 Sheets 1 and 2 - pages 6, 7, 24 and 25
+Clarification: these welds were made 11/30/26, before Rev 1 ("IFC - piping modifications") dated 12/3/26. Please confirm the as-built spools match Rev 1, or document the rework.
+
+WELDER QUALIFICATIONS
+E1 - Pedro Hernandez WPQ - page 18
+The WPQ was issued by Energy Transfer Partners on their WPS ETC-P1B4A. Please provide a West Tech WPQ on WPS WTE-6010-7018-NACE, or MPLX's written approval to use the other employer's qualification (B31.3 para. 328.2.3).
+
+E3 - MPLX production welder test - pages 19 to 21
+The test provided for Pedro Hernandez is an API 1104 pipeline test (12.75" X52, WPS P60/B60) and does not cover this B31.3 work. There is no MPLX production test for Raul Molinar. Please confirm MPLX's requirement for this scope and provide tests for both welders if required.
+
+E4 - Raul Molinar WPQ - page 22
+The certification block shows Fusion Services as the certifying organization. The WPQ must be certified by West Tech as the employer.
+
+E5 - Welder continuity log
+Not included in the package. Please provide it.
+
+WPS / PQR
+F2 - PQR WTE-6010-7018-NACE-PQR - pages 15 and 16
+The PQR is certified by the testing lab (Israel Ortega), and the lab report shows the tests were done by WH Labs. The PQR must be certified by West Tech (ASME IX QW-201).
+
+Please send the corrected documents when available and let me know if you have any questions.
+
+Thanks,
+
+Davy Francis
+Chief Inspector & Construction Coordinator
+Western Skies
+MPLX — Titan 1 Gas Plant
