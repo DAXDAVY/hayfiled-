@@ -1,0 +1,36 @@
+Subject: Titan 1 VRU/Flare Hydro Package - Remaining Items
+
+Hi,
+
+Thanks for getting back to us on the hydro package. The items you corrected are closed out, and I appreciate the quick turnaround. There are a few items left that we need to clear before the package can be released for hydro.
+
+I've attached a marked-up copy of the package to make these easy to find. The first page is an index, and each page with an open item has a red banner at the top and yellow highlights on the spot in question. The page numbers below refer to your original package.
+
+Test pressure (A1)
+Understood that MPLX Engineering will set the test pressure and temperature limits. We'll hold the hydro until we have those from them.
+
+Weld 3 on 2"-FG-12121-151, Sheet 1 (B1) - pages 8 and 26
+This 3/4" threadolet is on the iso, but it doesn't have a weld number on the weld map and I couldn't find a PT record for it. Could you add it to the weld map and send over the PT report?
+
+Welder qualifications - pages 18 to 22
+While you're working through these, please look over all of the welder qualification records in the package, not just the items below. We want to make sure every welder on this job has a current West Tech qualification to WPS WTE-6010-7018-NACE that covers the positions, sizes and thicknesses they welded. The specific items I found:
+
+- Pedro Hernandez WPQ (E1, page 18): This one was issued by Energy Transfer Partners on their WPS, ETC-P1B4A. We'll need either a West Tech WPQ on WTE-6010-7018-NACE, or written approval from MPLX to use his Energy Transfer qualification (B31.3 para. 328.2.3).
+
+- MPLX production welder test (E3, pages 19 to 21): The test in the package for Pedro is an API 1104 pipeline test (12.75" X52, WPS P60/B60), so it doesn't cover this B31.3 piping. I also didn't see one for Raul Molinar. Can you check with MPLX on what they require for this scope? If they need it, please provide tests for both welders.
+
+- Raul Molinar WPQ (E4, page 22): The certification block lists Fusion Services as the certifying company. Since West Tech is his employer, West Tech needs to certify it.
+
+- Welder continuity log (E5): I didn't find one in the package. Please include it.
+
+PQR (F2) - pages 15 and 16
+The PQR for WTE-6010-7018-NACE is certified by the testing lab, and the lab report shows WH Labs did the testing. Under ASME IX (QW-201) it needs to be certified by West Tech.
+
+Once you have the corrected documents, just send them my way. Feel free to give me a call if anything here is unclear or you'd like to talk any of it through.
+
+Thanks,
+
+Davy Francis
+Chief Inspector & Construction Coordinator
+Western Skies
+MPLX — Titan 1 Gas Plant
