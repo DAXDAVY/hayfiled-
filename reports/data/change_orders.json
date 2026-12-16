@@ -62,7 +62,7 @@
     {
       "no": "PCO-03",
       "title": "Reroute I&E tray cables underground; add 2\" spare conduit",
-      "status": "PRICING REQUESTED",
+      "status": "CO REV 0 $139,951.66 — APPROVAL ON HOLD",
       "chip": "open",
       "events": [
         {
@@ -72,10 +72,21 @@
         {
           "date": "2026-12-11",
           "text": "MPLX I&E added a 2\" spare conduit from SWRK-3110 to the north / south pipe rack."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "West Tech issued change order Rev 0: $139,951.66 lump sum (labor $43,536.49, equipment $33,093.35, materials $63,321.82); credits stated as applied with no amounts; quantities subject to field verification; rock / obstructions excluded. Josh Hinkle questioned the price."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "I reviewed the change order with the team. Our 3D take-off: about 70 ft added trench (130 ft to ~200 ft), width 1 ft to 2 ft, about 70 ft more cable. I recommend holding approval until West Tech provides an itemized, quantity-based breakdown with credits line by line."
         }
       ],
       "open": [
-        "West Tech / C&G price including credit; MPLX written authorization before work."
+        "Itemized breakdown with credits (item 60).",
+        "Second 2\" spare conduit (item 61).",
+        "RIO-104 vs RIO-106 (item 62).",
+        "MPLX written authorization before work."
       ]
     }
   ]
